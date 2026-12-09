@@ -2,6 +2,19 @@ DOMAIN-KEYWORD,qmai
 DOMAIN-KEYWORD,qimai
 DOMAIN-KEYWORD,zmcms
 DOMAIN-SUFFIX,hdsky.me
+# 国内主流网盘与下载 CDN 统一走直连，防止大文件误走自建 VPS
+DOMAIN-SUFFIX,uc.cn
+DOMAIN-SUFFIX,quark.cn
+DOMAIN-SUFFIX,aliyundrive.com
+DOMAIN-SUFFIX,aliyundrive.net
+DOMAIN-SUFFIX,alipan.com
+DOMAIN-SUFFIX,baidupcs.com
+DOMAIN-SUFFIX,pan.baidu.com
+DOMAIN-SUFFIX,115.com
+DOMAIN-SUFFIX,115cdn.net
+DOMAIN-SUFFIX,cloud.189.cn
+DOMAIN-SUFFIX,xunlei.com
+DOMAIN-SUFFIX,xycdn.com
 PROCESS-NAME,Transmission
 PROCESS-NAME,transmission-daemon
 PROCESS-NAME,qBittorrent
@@ -13,3 +26,13 @@ PROCESS-NAME,deluged
 PROCESS-NAME,rtorrent
 PROCESS-NAME,BitComet
 PROCESS-NAME,Motrix
+PROCESS-NAME,QuarkCloudDrive
+PROCESS-NAME,QuarkCloudDrive.exe
+PROCESS-NAME,aDrive
+PROCESS-NAME,aDrive.exe
+PROCESS-NAME,BaiduNetdisk
+PROCESS-NAME,BaiduNetdisk.exe
+PROCESS-NAME,Thunder
+PROCESS-NAME,Thunder.exe
+PROCESS-NAME,CloudDrive2
+PROCESS-NAME,clouddrive
