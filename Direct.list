@@ -2,3 +2,14 @@ DOMAIN-KEYWORD,qmai
 DOMAIN-KEYWORD,qimai
 DOMAIN-KEYWORD,zmcms
 DOMAIN-SUFFIX,hdsky.me
+PROCESS-NAME,Transmission
+PROCESS-NAME,transmission-daemon
+PROCESS-NAME,qBittorrent
+PROCESS-NAME,qbittorrent
+PROCESS-NAME,qbittorrent-nox
+PROCESS-NAME,aria2c
+PROCESS-NAME,Deluge
+PROCESS-NAME,deluged
+PROCESS-NAME,rtorrent
+PROCESS-NAME,BitComet
+PROCESS-NAME,Motrix
